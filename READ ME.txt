@@ -1,0 +1,53 @@
+
+       ============ Hospital Management System ==================
+
+ Overview
+
+This is a Spring Boot REST API project for managing hospitals and patients.
+
+( A ) Technologies Used :
+------------------------------
+
+- Java
+- Spring Boot
+- Spring Data JPA
+- Hibernate
+- MySQL
+- Docker
+- Maven
+
+( B ) Features :
+-------------------
+
+- CRUD Operations
+- One-to-Many Relationship
+- DTO
+- Validation
+- Global Exception Handling
+- Sorting
+- Pagination
+- Business Logic
+  - Admit patient only if beds are available.
+  - Reduce hospital bed count after admission.
+
+( C ) API Endpoints :
+-------------------------
+
+@ Hospital
+
+- GET /hospitals
+- GET /hospitals/{id}
+- POST /hospital
+- PUT /hospitals/{id}
+- DELETE /hospitals/{id}
+
+@ Patients
+
+- POST /hospital/{id}/patients
+- GET /hospitals/{id}/patients/{id}
+- PUT /hospitals/{id}/patients/{id}
+- DELETE /hospitals/{id}/patients/{id}
+
+------------------------------ > Author
+
+                                                           Nagasheshu K. 
